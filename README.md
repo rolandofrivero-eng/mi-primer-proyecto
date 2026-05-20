@@ -1,12 +1,12 @@
 # Mi Primer Proyecto
 
-Bienvenido a este repositorio de practica.
+Bienvenido a este repositorio de práctica.
 
-## Descripcion
+## Descripción
 
 Este proyecto sirve como punto de partida para aprender el flujo de trabajo con Git y GitHub: crear ramas, hacer commits y abrir Pull Requests.
 
-## Como contribuir
+## Cómo contribuir
 
 1. Haz un fork del repositorio
 2. Crea una rama nueva: `git checkout -b mi-mejora`
